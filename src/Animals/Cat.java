@@ -23,7 +23,7 @@ public class Cat {
     }
 
     public Cat(String type, String name, String color){
-        new Cat(type, name, color, age: 0);
+        new Cat(type, name, color, 0);
     }
 
     public void setName(String value) {
